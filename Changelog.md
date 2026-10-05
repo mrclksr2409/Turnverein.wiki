@@ -3,6 +3,11 @@
 _Automatisch übernommen aus der [README](https://github.com/mrclksr2409/Turnverein/blob/main/README.md)._
 
 
+### 1.5.3 — 2026-10-05
+- Fixed: `titel` and `ebene` were ignored or cut off when the editor turned the quotes into typographic quotes (`„…“`, `“…”`).
+- Fixed: `ebene` now also applies to the automatic group/facility headings; below a custom title they are one level lower.
+- Fixed: custom titles are no longer forced to a fixed font size, so the chosen level is visible.
+
 ### 1.5.2 — 2026-10-05
 - Added: custom headings for all shortcodes via `titel="Text"`, heading level via `ebene="h2"`…`h6`.
 - Added: detailed wiki in `docs/wiki/`, synced to the GitHub wiki on every push to `main`.
