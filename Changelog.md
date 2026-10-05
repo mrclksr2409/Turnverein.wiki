@@ -3,6 +3,12 @@
 _Automatisch übernommen aus der [README](https://github.com/mrclksr2409/Turnverein/blob/main/README.md)._
 
 
+### 1.6.0 — 2026-10-05
+- Changed: the plugin no longer outputs any frontend CSS. All CSS classes stay in place so the shortcodes can be styled in the theme; the former default styles are available as a template in the wiki (*Design anpassen*).
+
+### 1.5.4 — 2026-10-05
+- Added: `trainer="nein"` option for `[tv_belegungsplan]` to hide the trainer column.
+
 ### 1.5.3 — 2026-10-05
 - Fixed: `titel` and `ebene` were ignored or cut off when the editor turned the quotes into typographic quotes (`„…“`, `“…”`).
 - Fixed: `ebene` now also applies to the automatic group/facility headings; below a custom title they are one level lower.
