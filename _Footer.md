@@ -1,0 +1,1 @@
+Turnverein Manager 1.5.2 · automatisch aktualisiert am 05.10.2026 aus Commit [`d5bc491`](https://github.com/mrclksr2409/Turnverein/commit/d5bc491) · Quelle: [`docs/wiki/`](https://github.com/mrclksr2409/Turnverein/tree/main/docs/wiki)
