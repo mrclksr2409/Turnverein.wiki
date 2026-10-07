@@ -2,7 +2,7 @@
 
 Willkommen in der Dokumentation des **Turnverein Manager**, einem WordPress-Plugin zur Verwaltung von Sportstätten, Trainern, Gruppen und Trainingszeiten eines Turnvereins.
 
-> **Aktuelle Version:** 1.6.0 · Stand: 05.10.2026
+> **Aktuelle Version:** 1.6.1 · Stand: 07.10.2026
 >
 > Dieses Wiki wird bei jedem Push auf `main` automatisch aus dem Ordner [`docs/wiki/`](https://github.com/mrclksr2409/Turnverein/tree/main/docs/wiki) des Repositorys aktualisiert. Änderungen bitte dort vornehmen – direkte Bearbeitungen im Wiki werden beim nächsten Push überschrieben.
 
